@@ -2,23 +2,11 @@
   "templateMeta": {
     "name": "view-scheduled-task",
     "title": "View Scheduled State Machine",
+    "subtitle": "{{ data.key }}",
     "category": "schedule"
   },
   "type": "AdaptiveCard",
   "body": [
-    {
-      "type": "Container",
-      "color": "accent",
-      "spacing": "none",
-      "items": [
-        {
-          "type": "TextBlock",
-          "text": "{{ data.key }}",
-          "weight": "bolder",
-          "spacing": "none"
-        }
-      ]
-    },
     {
       "type": "ColumnSet",
       "columns": [
