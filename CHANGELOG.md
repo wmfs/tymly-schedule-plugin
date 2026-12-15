@@ -1,3 +1,31 @@
+## [1.17.0](https://github.com/wmfs/tymly-schedule-plugin/compare/v1.16.0...v1.17.0) (2026-12-15)
+
+### New Feature(s) :rocket:
+
+* [sc-35335] Card titles and headings move to templateMeta for the page header ([#250](https://github.com/wmfs/tymly-schedule-plugin/issues/250)) ([613c3fc](https://github.com/wmfs/tymly-schedule-plugin/commit/613c3fcb6941e1a2138905d0fcbf9a973518d4bf))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#234](https://github.com/wmfs/tymly-schedule-plugin/issues/234)) ([c538fb3](https://github.com/wmfs/tymly-schedule-plugin/commit/c538fb34052fada925025700a969f2fbd3a536e8))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#235](https://github.com/wmfs/tymly-schedule-plugin/issues/235)) ([1f1397d](https://github.com/wmfs/tymly-schedule-plugin/commit/1f1397d3e7fe964063f86037d2d0706370dbd061))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#238](https://github.com/wmfs/tymly-schedule-plugin/issues/238)) ([884209f](https://github.com/wmfs/tymly-schedule-plugin/commit/884209fb5d03f6c857f151cd2282b7b142c4fd19))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#240](https://github.com/wmfs/tymly-schedule-plugin/issues/240)) ([15d6e21](https://github.com/wmfs/tymly-schedule-plugin/commit/15d6e210ced7d814c612925b720bcd51b564c869))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#241](https://github.com/wmfs/tymly-schedule-plugin/issues/241)) ([1f65afd](https://github.com/wmfs/tymly-schedule-plugin/commit/1f65afde09bb1c131092a1ec108f86a96f0f7486))
+* **deps-dev:** update dependency @wmfs/tymly to v1.326.0 ([#236](https://github.com/wmfs/tymly-schedule-plugin/issues/236)) ([f6d8f41](https://github.com/wmfs/tymly-schedule-plugin/commit/f6d8f41275d40c3942a37be431ef50ae51d38725))
+* **deps-dev:** update dependency @wmfs/tymly to v1.327.0 ([#237](https://github.com/wmfs/tymly-schedule-plugin/issues/237)) ([8fefaf6](https://github.com/wmfs/tymly-schedule-plugin/commit/8fefaf660d3f3a4e2c2410009f15ae359d03448a))
+* **deps-dev:** update dependency @wmfs/tymly to v1.328.1 ([#239](https://github.com/wmfs/tymly-schedule-plugin/issues/239)) ([2943400](https://github.com/wmfs/tymly-schedule-plugin/commit/29434001e0ae0409e5960661e1fa10892b20ddaa))
+* **deps-dev:** update dependency @wmfs/tymly to v1.334.0 ([#246](https://github.com/wmfs/tymly-schedule-plugin/issues/246)) ([5d50d1f](https://github.com/wmfs/tymly-schedule-plugin/commit/5d50d1ff2b68702d6e5fab72b081bc8c89b77db2))
+* **deps-dev:** update dependency @wmfs/tymly-pg-plugin to v1.356.0 ([#242](https://github.com/wmfs/tymly-schedule-plugin/issues/242)) ([5d25087](https://github.com/wmfs/tymly-schedule-plugin/commit/5d250870c4c59acf3011ce433b9837020ac172cc))
+* **deps-dev:** update dependency @wmfs/tymly-pg-plugin to v1.357.0 ([#244](https://github.com/wmfs/tymly-schedule-plugin/issues/244)) ([27ae099](https://github.com/wmfs/tymly-schedule-plugin/commit/27ae099e0b8963422453bfae8b8ba6e9d1af9194))
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#247](https://github.com/wmfs/tymly-schedule-plugin/issues/247)) ([942694e](https://github.com/wmfs/tymly-schedule-plugin/commit/942694eec689b4c65d6c1484a54a90afb19fdea4))
+* **deps-dev:** update dependency semantic-release to v26 ([#248](https://github.com/wmfs/tymly-schedule-plugin/issues/248)) ([566ba35](https://github.com/wmfs/tymly-schedule-plugin/commit/566ba35fb270195750e2909eab864dcc6b051869))
+* **deps-dev:** update devdependencies (non-major) ([#249](https://github.com/wmfs/tymly-schedule-plugin/issues/249)) ([2ba75d8](https://github.com/wmfs/tymly-schedule-plugin/commit/2ba75d809980c51abcfaa2a2de5120a424f4ce27))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([11dfe2a](https://github.com/wmfs/tymly-schedule-plugin/commit/11dfe2a76c43d6fc862177a6e87bcb57351bf1ce))
+* use wmfs/tymly-ci@1 [sc-34622] ([#245](https://github.com/wmfs/tymly-schedule-plugin/issues/245)) ([5d10190](https://github.com/wmfs/tymly-schedule-plugin/commit/5d10190c69c8f21affa6cb7a6607803ac7f676cb))
+
 ## [1.16.0](https://github.com/wmfs/tymly-schedule-plugin/compare/v1.15.0...v1.16.0) (2026-11-02)
 
 ### Build system dependencies :hammer:
